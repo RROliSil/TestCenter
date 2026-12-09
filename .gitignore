@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+*.exe
+~$*.xlsx
+Provas Feitas/*.xlsx
+Provas Feitas/banco_provas.json
+Provas Feitas/historico_provas.csv
+config_admin.json
+config_theme.json

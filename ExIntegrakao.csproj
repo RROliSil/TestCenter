@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>assets\exintegrakao.ico</ApplicationIcon>
+    <AssemblyName>ExIntegrakao</AssemblyName>
+    <Product>ExIntegrakao - Central de Avaliações de Excel</Product>
+    <Company>ExIntegrakao</Company>
+    <Version>1.2.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="assets\logo_exintegrakao.png" LogicalName="ExIntegrakao.logo_exintegrakao.png" />
+    <EmbeddedResource Include="assets\exintegrakao.ico" LogicalName="ExIntegrakao.exintegrakao.ico" />
+    <EmbeddedResource Include="Templates\TESTE EXCEL - APRENDIZ .xlsx" LogicalName="ExIntegrakao.Template.TESTE EXCEL - APRENDIZ .xlsx" />
+    <EmbeddedResource Include="Templates\TESTE EXCEL- AUX ADMINISTRATIVO.xlsx" LogicalName="ExIntegrakao.Template.TESTE EXCEL- AUX ADMINISTRATIVO.xlsx" />
+  </ItemGroup>
+
+</Project>
