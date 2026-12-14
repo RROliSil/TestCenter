@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/icon.png" width="96" alt="ExIntegrakao Logo" />
+<img src="assets/icon.png" width="96" alt="TestCenter Logo" />
 
-# 📊 ExIntegrakao — Central Automatizada de Avaliações de Excel
+# 📊 TestCenter — Central Automatizada de Avaliações de Excel
 
 **Ferramenta desktop em C# (.NET 10 WinForms) criada para facilitar muito o dia a dia das equipes de RH e recrutamento**, automatizando a aplicação de provas práticas de Microsoft Excel com proteção total dos modelos originais, salvamento automático via COM e auditoria em 1 clique.
 
@@ -20,7 +20,7 @@
 
 Aplicar testes práticos de Excel manualmente gera dores recorrentes para recrutadores e candidatos: modelos originais sobrescritos acidentalmente, candidatos fechando a planilha no **"X"** e clicando em *"Não Salvar"*, arquivos perdidos sem identificação e tempo gasto configurando cada máquina de integração.
 
-O **ExIntegrakao** elimina 100% desses problemas: basta o candidato selecionar a avaliação, informar seu nome completo e realizar a prova. O sistema cuida automaticamente da cópia isolada, abertura na primeira aba (`A1`), salvamento invisível a cada troca de aba e ao fechar o Excel, cronômetro e registro de auditoria em **JSON + CSV**.
+O **TestCenter** elimina 100% desses problemas: basta o candidato selecionar a avaliação, informar seu nome completo e realizar a prova. O sistema cuida automaticamente da cópia isolada, abertura na primeira aba (`A1`), salvamento invisível a cada troca de aba e ao fechar o Excel, cronômetro e registro de auditoria em **JSON + CSV**.
 
 ---
 
@@ -43,7 +43,7 @@ O **ExIntegrakao** elimina 100% desses problemas: basta o candidato selecionar a
 ## 🗂️ Estrutura do Projeto
 
 ```text
-ExIntegrakao/
+TestCenter/
 ├── ExIntegrakao.csproj          # Projeto .NET 10 WinForms (EmbeddedResource + Single-File)
 ├── Program.cs                   # Roteamento Launcher / Instalador (--install, --silent-install) / --self-test
 ├── AppConfigAndStorage.cs       # Gestão de pastas, temas, atalho Desktop, hash SHA-256 e histórico JSON/CSV

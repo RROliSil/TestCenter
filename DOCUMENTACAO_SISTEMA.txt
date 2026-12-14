@@ -1,12 +1,12 @@
 ================================================================================
-DOCUMENTAÇÃO DO SISTEMA - EXINTEGRAKAO: CENTRAL DE AVALIAÇÕES DE EXCEL
-Última Atualização: 09/12/2026
+DOCUMENTAÇÃO DO SISTEMA - TESTCENTER: CENTRAL DE AVALIAÇÕES DE EXCEL
+Última Atualização: 14/12/2026
 Versão: 1.2.0
 ================================================================================
 
 1. VISÃO GERAL DO SISTEMA
 --------------------------------------------------------------------------------
-O "ExIntegrakao - Central de Avaliações de Excel" é um sistema desktop (Launcher
+O "TestCenter - Central de Avaliações de Excel" é um sistema desktop (Launcher
 + Instalador Único) desenvolvido em C# (.NET 10 Windows Forms, Self-Contained
 Single-File) para aplicação automatizada e segura de avaliações práticas de
 Microsoft Excel (ex.: Teste Excel - Aprendiz, Teste Excel - Aux Administrativo).
@@ -18,7 +18,7 @@ que o candidato jamais altere o template original e jamais perca suas respostas
 ao fechar o Excel.
 
 
-2. IDENTIDADE VISUAL E PALETA DE CORES (EXINTEGRAKAO)
+2. IDENTIDADE VISUAL E PALETA DE CORES (TESTCENTER)
 --------------------------------------------------------------------------------
 - Verde Esmeralda Principal (BrandPrimary):   #107C41 (RGB: 16, 124, 65)
 - Verde Petróleo Secundário (BrandSecondary): #0F766E (RGB: 15, 118, 110)
